@@ -1,0 +1,16 @@
+.card {
+  max-width: 700px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(146, 137, 137, 0.2);
+  font-family: Arial, sans-serif;
+  background: #d15a5a;
+  
+}
+#root{
+   background-color: rgb(185, 77, 140);
+   height: 1000px;
+   padding: 200px;
+   padding-left: 300px;
+}
